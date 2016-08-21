@@ -11,3 +11,5 @@ Content/Maps/AbandonedPlace/
 Content/Maps/Subway_Station/
 
 
+config.bat
+node_modules
